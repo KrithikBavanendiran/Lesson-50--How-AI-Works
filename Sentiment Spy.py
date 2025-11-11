@@ -12,7 +12,7 @@ if not user_name:
 
 conversation_history=[]
 
-print(f"\n{Fore.CYAN}Hello, Agent{user_name}")
+print(f"\n{Fore.CYAN}Hello, Agent {user_name}")
 print(f"Type a Sentence and I will analyze your sentences with TextBlob and show you the sentiment. ")
 print(f"Type {Fore.YELLOW}'reset'{Fore.CYAN} to quit.{Style.RESET_ALL}")
 

@@ -1,0 +1,21 @@
+👋🎉 Welcome to Sentiment Spy! 🕵️
+Please enter your name:  Krithik
+
+Hello, Agent Krithik
+Type a Sentence and I will analyze your sentences with TextBlob and show you the sentiment. 
+Type 'reset' to quit.
+>> Ok
+😊 Positive sentiment detected! (Polarity: 0.50, Positive)
+>> hwppy
+😐 Neutral sentiment detected! (Polarity: 0.00, Neutral)
+>> happy
+😊 Positive sentiment detected! (Polarity: 0.80, Positive)
+>> sad
+😢 Negative sentiment detected! (Polarity: -0.50, Negative)
+>> exit
+Here is the summary of the statements
+Positive Statements:  2
+Neutral Statements:  1
+Negative Statements:  1
+
+ Exiting Sentiment Spy. Farewell, Agent Krithik! 
